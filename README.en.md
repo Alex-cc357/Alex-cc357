@@ -11,13 +11,15 @@ I design websites, visual identities and apps. I love science fiction, volcanic 
 
 I started building my own apps because I wanted a say in how they looked, where they stored my files and what they could share. I’m exploring those choices in two projects I use myself.
 
-### In development
+### My apps
 
-**A desktop video player**  
-I want to find the exact frame with my keyboard, save it at full resolution and get back to the movie without losing my place. There’s already a portable Windows edition, and I’m testing a Linux build.
+<a href="https://github.com/Alex-cc357/Arxon/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Alex-cc357/Arxon/main/assets/arxon.png" alt="Arxon Player" width="100%"></a>
 
-**A private vault for Android**  
-I’m working on a way to organize photos and videos without sending them to the cloud. I want finding a file again to feel as easy as putting it away.
+I built Arxon to find a single frame and save it without leaving the movie. It runs on Windows, with a portable edition and an experimental Linux build. [Explore Arxon ↗](https://github.com/Alex-cc357/Arxon/blob/main/README.en.md)
+
+<a href="https://github.com/Alex-cc357/Velia/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Alex-cc357/Velia/main/assets/velia.png" alt="Velia" width="100%"></a>
+
+I use Velia to organize photos and videos on Android without uploading them to the cloud. Each vault holds its own albums. [Explore Velia ↗](https://github.com/Alex-cc357/Velia/blob/main/README.en.md)
 
 ### What I work with
 

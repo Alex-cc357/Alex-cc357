@@ -11,13 +11,15 @@ Diseño sitios web, identidades visuales y aplicaciones. Me gustan la ciencia fi
 
 Empecé a crear mis propias apps porque quería decidir cómo se veían, dónde guardaban mis archivos y qué podían compartir. Ahora pruebo esas ideas en dos proyectos que uso en mi día a día.
 
-### En desarrollo
+### Mis aplicaciones
 
-**Un reproductor de video para escritorio**  
-Quiero encontrar un fotograma exacto con el teclado, guardarlo a resolución completa y volver a la película sin perder el hilo. La versión de Windows ya tiene edición portable y estoy probando una para Linux.
+<a href="https://github.com/Alex-cc357/Arxon"><img src="https://raw.githubusercontent.com/Alex-cc357/Arxon/main/assets/arxon.png" alt="Arxon Player" width="100%"></a>
 
-**Una bóveda privada para Android**  
-Estoy trabajando en una forma de organizar fotos y videos sin subirlos a la nube. Me interesa especialmente que sea tan fácil recuperar un archivo como guardarlo.
+Creé Arxon para encontrar un fotograma y guardarlo sin salir de la película. Tiene una edición instalable y otra portable para Windows, además de una versión experimental para Linux. [Ver Arxon ↗](https://github.com/Alex-cc357/Arxon)
+
+<a href="https://github.com/Alex-cc357/Velia"><img src="https://raw.githubusercontent.com/Alex-cc357/Velia/main/assets/velia.png" alt="Velia" width="100%"></a>
+
+Con Velia organizo fotos y videos en Android sin subirlos a la nube. Cada bóveda tiene sus propios álbumes. [Ver Velia ↗](https://github.com/Alex-cc357/Velia)
 
 ### Con qué trabajo
 
