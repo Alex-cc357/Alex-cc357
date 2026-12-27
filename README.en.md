@@ -11,6 +11,12 @@ I design websites, visual identities and apps. I love science fiction, volcanic 
 
 I started building my own apps because I wanted a say in how they looked, where they stored my files and what they could share. I’m exploring those choices in two projects I use myself.
 
+### 💚 How I build software
+
+**Independent, customizable software that works offline and respects your privacy.**
+
+Arxon and Velia are completely free. All contributions are voluntary and every feature is available to everyone. Sharing a bug report or an idea helps me improve these apps, too.
+
 ### My apps
 
 <a href="https://github.com/Alex-cc357/Arxon/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Alex-cc357/Arxon/main/assets/arxon.png" alt="Arxon Player" width="100%"></a>

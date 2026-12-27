@@ -11,6 +11,12 @@ Diseño sitios web, identidades visuales y aplicaciones. Me gustan la ciencia fi
 
 Empecé a crear mis propias apps porque quería decidir cómo se veían, dónde guardaban mis archivos y qué podían compartir. Ahora pruebo esas ideas en dos proyectos que uso en mi día a día.
 
+### 💚 Mi filosofía
+
+**Software independiente, personalizable, que funciona sin conexión y respeta tu privacidad.**
+
+Arxon y Velia son completamente gratuitos. Las aportaciones son voluntarias y todas las funciones están disponibles para todos. Reportar un error o compartir una idea también me ayuda a mejorar estas aplicaciones.
+
 ### Mis aplicaciones
 
 <a href="https://github.com/Alex-cc357/Arxon"><img src="https://raw.githubusercontent.com/Alex-cc357/Arxon/main/assets/arxon.png" alt="Arxon Player" width="100%"></a>
