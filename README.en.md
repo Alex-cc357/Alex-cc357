@@ -5,6 +5,8 @@
 <p align="center"><strong>UX/UI design · Web development · Independent software</strong><br>
 Mexico &nbsp; / &nbsp; <a href="https://alexrye.pro">alexrye.pro</a> &nbsp; / &nbsp; <a href="https://github.com/Alex-cc357/Alex-cc357/blob/main/README.md">Español</a></p>
 
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Buy me a coffee · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
+
 ## Hi, I’m Alex Rye
 
 I design websites, visual identities and apps. I love science fiction, volcanic landscapes and software that still works when the internet goes down.
