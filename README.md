@@ -5,6 +5,8 @@
 <p align="center"><strong>Diseño UX/UI · Desarrollo web · Software independiente</strong><br>
 México &nbsp; / &nbsp; <a href="https://alexrye.pro">alexrye.pro</a> &nbsp; / &nbsp; <a href="https://github.com/Alex-cc357/Alex-cc357/blob/main/README.en.md">English</a></p>
 
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Invítame un café · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Inv%C3%ADtame_un_caf%C3%A9-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
+
 ## Hola, soy Alex Rye
 
 Diseño sitios web, identidades visuales y aplicaciones. Me gustan la ciencia ficción, los paisajes volcánicos y los programas que siguen funcionando cuando se va el internet.
